@@ -1,0 +1,28 @@
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\bin\Debug\net8.0-windows\GaussianSolver.exe
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\bin\Debug\net8.0-windows\GaussianSolver.deps.json
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\bin\Debug\net8.0-windows\GaussianSolver.runtimeconfig.json
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\bin\Debug\net8.0-windows\GaussianSolver.dll
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\bin\Debug\net8.0-windows\GaussianSolver.pdb
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\obj\Debug\net8.0-windows\Gaussian Solver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\obj\Debug\net8.0-windows\Gaussian Solver.AssemblyInfoInputs.cache
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\obj\Debug\net8.0-windows\Gaussian Solver.AssemblyInfo.cs
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\obj\Debug\net8.0-windows\Gaussian Solver.csproj.CoreCompileInputs.cache
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\obj\Debug\net8.0-windows\GaussianSolver.dll
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\obj\Debug\net8.0-windows\refint\GaussianSolver.dll
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\obj\Debug\net8.0-windows\GaussianSolver.pdb
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\obj\Debug\net8.0-windows\Gaussian Solver.genruntimeconfig.cache
+C:\Users\ZBOOKG5\Documents\Codex\2026-12-03\d-gaussian-solver\outputs\Gaussian Solver\obj\Debug\net8.0-windows\ref\GaussianSolver.dll
+F:\Gaussian Solver\bin\Debug\net8.0-windows\GaussianSolver.exe
+F:\Gaussian Solver\bin\Debug\net8.0-windows\GaussianSolver.deps.json
+F:\Gaussian Solver\bin\Debug\net8.0-windows\GaussianSolver.runtimeconfig.json
+F:\Gaussian Solver\bin\Debug\net8.0-windows\GaussianSolver.dll
+F:\Gaussian Solver\bin\Debug\net8.0-windows\GaussianSolver.pdb
+F:\Gaussian Solver\obj\Debug\net8.0-windows\Gaussian Solver.GeneratedMSBuildEditorConfig.editorconfig
+F:\Gaussian Solver\obj\Debug\net8.0-windows\Gaussian Solver.AssemblyInfoInputs.cache
+F:\Gaussian Solver\obj\Debug\net8.0-windows\Gaussian Solver.AssemblyInfo.cs
+F:\Gaussian Solver\obj\Debug\net8.0-windows\Gaussian Solver.csproj.CoreCompileInputs.cache
+F:\Gaussian Solver\obj\Debug\net8.0-windows\GaussianSolver.dll
+F:\Gaussian Solver\obj\Debug\net8.0-windows\refint\GaussianSolver.dll
+F:\Gaussian Solver\obj\Debug\net8.0-windows\GaussianSolver.pdb
+F:\Gaussian Solver\obj\Debug\net8.0-windows\Gaussian Solver.genruntimeconfig.cache
+F:\Gaussian Solver\obj\Debug\net8.0-windows\ref\GaussianSolver.dll
